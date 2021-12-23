@@ -10,11 +10,11 @@ First, you need to create a Runtime Audio Importer object.
 
 If you want to track the progress of importing audio data (for example, to implement a loading screen), then you need to bind to the "On Progress" delegate.
 
-![An example of binding to the On Progress delegate](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/bindtoonprogress.jpg)
+![An example of binding to the On Progress delegate](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/bindeventtoonprogress.jpg)
 
 To know when the import process is complete, as well as to get the SoundWave reference, you need to bind to the "On Result" delegate.
 
-![An example of binding to the On Result delegate](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/bindtoonresult.jpg)
+![An example of binding to the On Result delegate](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/bindeventtoonresult.jpg)
 
 To start importing, call the appropriate function. You can import audio data from both compressed and uncompressed formats.
 
