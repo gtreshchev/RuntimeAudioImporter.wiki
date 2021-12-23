@@ -18,12 +18,6 @@ To know when the import process is complete, as well as to get the SoundWave ref
 
 To start importing, call the appropriate function. You can import audio data from both compressed and uncompressed formats.
 
-![Import Audio From File node example](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/importaudiofromfile.jpg)
-
-![Import Audio From Buffer node example](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/importaudiofrombuffer.jpg)
-
-![Import Audio From RAW File node example](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/importaudiofromrawfile.jpg)
-
-![Import Audio From RAW Buffer node example](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/importaudiofromrawbuffer.jpg)
+![Import Audio nodes examples](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/importaudio.jpg)
 
 After the import is finished, you will get the SoundWave from the "On Result" delegate.
