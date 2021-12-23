@@ -9,7 +9,6 @@ The main thing you should know is how to rewind a sound wave. When playing a sou
 
 ***
 
-
 To rewind the playback time of the sound wave, use the **Rewind Playback Time** function
 
 <p align="center">
