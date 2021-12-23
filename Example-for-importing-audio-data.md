@@ -1,7 +1,3 @@
-<p align="center">
-<img src="" alt="">
-</p>
-
 This process can be represented by several points:
 1. Create Runtime Audio Importer.
 2. Bind to all required delegates ("On Progress" and "On Result").
