@@ -33,7 +33,7 @@ To check if the sound wave is playing, use the **Is Playback Finished** function
 
 ***
 
-To track the end of audio playback, bind to the "On Audio Playback Finished" delegate.
+To track the end of audio playback, bind to the **On Audio Playback Finished** delegate.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/bindeventonaudioplaybackfinished.jpg" alt="An example of binding to the "On Audio Playback Finished" delegate">
