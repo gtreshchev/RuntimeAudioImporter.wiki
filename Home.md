@@ -9,3 +9,6 @@ There're two ways to install the plugin:
 
 ## Basic internal description
 Any imported audio data is transcoded to 32-bit IEEE floating point PCM format, which is used to instantly transfer data to the audio render during playback. The plugin uses custom sound wave inherited from UProceduralSoundWave.
+
+## Example for importing and playing a sound wave
+![](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/fullexample.jpg)
