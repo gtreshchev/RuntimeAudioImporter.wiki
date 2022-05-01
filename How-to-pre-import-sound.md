@@ -6,6 +6,8 @@ Then you just need to drag and drop the file into the editor and it will be pres
 
 ![Pre-Imported Sound Asset](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/preimportedasset.jpg)
 
+***
+
 You can import pre-imported sound with the following function. All further actions are the same as indicated [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-importing-audio-data) and [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-playing-sound-waves).
 
 <p align="center">
