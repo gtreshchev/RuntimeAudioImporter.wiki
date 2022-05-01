@@ -1,4 +1,4 @@
-This process can be represented by several points:
+This process can be represented by several steps:
 1. Create Runtime Audio Importer.
 2. Bind to all required delegates (**On Progress** and **On Result**).
 3. Import audio from file or buffer.
