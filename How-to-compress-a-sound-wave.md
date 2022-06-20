@@ -1,4 +1,4 @@
-If your imported sound wave is very long and you want to take up as little memory as possible, then you need to compress it.
+If your imported sound wave is very long and you want to take up as little memory as possible, then you need to compress it. However, note that garbage collection and stability issues are possible.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/compresssoundwave.jpg" alt="An example of compressing the sound wave">
