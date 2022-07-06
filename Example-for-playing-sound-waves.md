@@ -41,7 +41,7 @@ To track the end of audio playback, bind to the **On Audio Playback Finished** d
 
 ***
 
-You can clear the audio data using the **Release Memory** function.
+You can manually clear the audio data using the **Release Memory** function. It is not recommended to do manually, but it can be useful if you have disabled Garbage Collector.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/releasememory.jpg" alt="Release Memory node">
