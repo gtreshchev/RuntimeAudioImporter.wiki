@@ -1,7 +1,7 @@
 After you have imported a sound wave, you can export it to memory or a file
 
 <p align="center">
-<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/exportsoundwave.jpg" alt="Export Sound Wave node">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/exportsoundwave.jpg" alt="Export Sound Wave nodes">
 </p>
 
 ***
