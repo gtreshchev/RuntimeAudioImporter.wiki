@@ -1,4 +1,4 @@
-Warning! It has garbage collection issues, so it's not recommended to use it.
+### Warning! It has garbage collection issues, so it's not recommended to use it.
 
 If your imported sound wave is very long and you want to take up as little memory as possible, then you need to compress it. However, note that garbage collection and stability issues are possible.
 
