@@ -2,7 +2,10 @@ This process can be represented by several steps:
 1. Create Runtime Audio Importer.
 2. Bind to all required delegates (**On Progress** and **On Result**).
 3. Import audio from file or buffer.
-4. Play the imported sound wave received through the **On Result** delegate.
+4. Play the imported sound wave received through the **On Result** delegate (more info [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-playing-sound-waves))
+
+<details>
+<summary>Blueprints example</summary>
 
 ***
 
@@ -39,3 +42,78 @@ To start importing, call the appropriate function. You can import audio data fro
 ***
 
 After the import is finished, you will get the SoundWave from the **On Result** delegate.
+
+</details>
+
+<details>
+<summary>C++ example</summary>
+This is a basic code example for importing audio from a file.
+
+For importing, the example uses the **ImportAudioExample** function located in the **UImportAudioClassExample** class in the **EXAMPLEMODULE** module.
+
+Don't forget to add the **RuntimeAudioImporter** module as either **PublicDependencyModuleNames** or **PrivateDependencyModuleNames** to **.Build.cs**, and to your project's **.uproject**.
+
+**Header file (.h):**
+```c++
+#pragma once
+
+#include "CoreMinimal.h"
+#include "UObject/Object.h"
+#include "ImportAudioClassExample.generated.h"
+
+UCLASS(BlueprintType)
+class EXAMPLEMODULE_API UImportAudioClassExample : public UObject
+{
+	GENERATED_BODY()
+
+public:
+	UFUNCTION(BlueprintCallable)
+	void ImportAudioExample();
+
+private:
+	UPROPERTY()
+	class URuntimeAudioImporterLibrary* RuntimeAudioImporter;
+};
+```
+
+**Source file (.cpp):**
+```c++
+#include "ImportAudioClassExample.h"
+#include "RuntimeAudioImporterLibrary.h"
+
+void UImportAudioClassExample::ImportAudioExample()
+{
+	RuntimeAudioImporter = URuntimeAudioImporterLibrary::CreateRuntimeAudioImporter();
+
+	if (!RuntimeAudioImporter)
+	{
+		UE_LOG(LogTemp, Error, TEXT("Failed to create audio importer"));
+		return;
+	}
+
+	RuntimeAudioImporter->OnProgressNative.AddWeakLambda(this, [](int32 Percentage)
+	{
+		UE_LOG(LogTemp, Log, TEXT("Audio importing percentage: %d"), Percentage);
+	});
+
+	RuntimeAudioImporter->OnResultNative.AddWeakLambda(this, [this](URuntimeAudioImporterLibrary* Importer, UImportedSoundWave* ImportedSoundWave, ETranscodingStatus Status)
+	{
+		if (Status == ETranscodingStatus::SuccessfulImport)
+		{
+			UE_LOG(LogTemp, Warning, TEXT("Successfully imported audio with sound wave %s"), *ImportedSoundWave->GetName());
+			// Handle ImportedSoundWave playback here
+		}
+		else
+		{
+			UE_LOG(LogTemp, Error, TEXT("Failed to import audio"));
+		}
+
+		RuntimeAudioImporter = nullptr;
+	});
+
+	RuntimeAudioImporter->ImportAudioFromFile(TEXT("C:/Folder/Example.mp3"), EAudioFormat::Auto);
+}
+```
+</p>
+
+</details>
