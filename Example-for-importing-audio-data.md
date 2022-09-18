@@ -101,7 +101,7 @@ void UImportAudioClassExample::ImportAudioExample()
 		if (Status == ETranscodingStatus::SuccessfulImport)
 		{
 			UE_LOG(LogTemp, Warning, TEXT("Successfully imported audio with sound wave %s"), *ImportedSoundWave->GetName());
-			// Handle ImportedSoundWave playback here
+			// Here you can handle ImportedSoundWave playback, like "UGameplayStatics::PlaySound2D(this, ImportedSoundWave);"
 		}
 		else
 		{
