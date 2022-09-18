@@ -85,7 +85,7 @@ void UImportAudioClassExample::ImportAudioExample()
 {
 	RuntimeAudioImporter = URuntimeAudioImporterLibrary::CreateRuntimeAudioImporter();
 
-	if (!RuntimeAudioImporter)
+	if (!IsValid(RuntimeAudioImporter))
 	{
 		UE_LOG(LogTemp, Error, TEXT("Failed to create audio importer"));
 		return;
