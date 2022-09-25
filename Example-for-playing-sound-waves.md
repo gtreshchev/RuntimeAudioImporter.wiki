@@ -1,15 +1,12 @@
-The use of a sound wave in this plugin is slightly different from the regular one.
-
-
-The main thing you should know is how to rewind a sound wave. When playing a sound wave, **always set "Start Time" to "0"**
+To play back an imported sound wave, use the same functions as for a regular one. For example using the PlaySound2D or Play function from an audio component such as Sound Cue.
 
 <p align="center">
-<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/playsoundzerostarttime.jpg" alt="An example of different methods for playing audio, where Start Time = 0">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/playsoundwave.jpg" alt="Different examples for playing a sound wave">
 </p>
 
 ***
 
-To rewind the playback time of the sound wave, use the **Rewind Playback Time** function
+To rewind the playback time of the sound wave, use the **Rewind Playback Time** function.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/rewindplaybacktime.jpg" alt="An example of rewinding playback of a sound wave for 32 seconds">
