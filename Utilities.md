@@ -1,4 +1,4 @@
-After you have imported a sound wave, you can export it to memory or a file
+After you have imported a sound wave, you can export it to memory or a file. Only OGG Vorbis and WAV formats are currently supported for export.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/exportsoundwave.jpg" alt="Export Sound Wave nodes">
@@ -6,7 +6,7 @@ After you have imported a sound wave, you can export it to memory or a file
 
 ***
 
-You can transcode one RAW format to another using the corresponding functions
+You can transcode one RAW format to another using the corresponding functions.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/transcoderaw.jpg" alt="Transcode RAW Data nodes">
@@ -14,7 +14,7 @@ You can transcode one RAW format to another using the corresponding functions
 
 ***
 
-You can manually try to get the audio data format. The first method involves recognition by file extension. The second involves recognition from audio data, which is more accurate, but expensive, as it involves loading audio data into memory. This does not need to be called manually as it is called automatically when importing
+You can manually try to get the audio data format. The first method involves recognition by file extension. The second involves recognition from audio data, which is more accurate, but expensive, as it involves loading audio data into memory. This does not need to be called manually as it is called automatically when importing.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/getaudioformat.jpg" alt="Get Audio Format nodes">
@@ -22,7 +22,7 @@ You can manually try to get the audio data format. The first method involves rec
 
 ***
 
-You can bind to the **On Generate PCM Data** delegate to get PCM data as the sound wave plays. This can be useful when analyzing audio data
+You can bind to the **On Generate PCM Data** delegate to get PCM data as the sound wave plays. This can be useful when analyzing audio data.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/ongeneratepcmdata.jpg" alt="On Generate PCM Data delegate">
@@ -30,7 +30,7 @@ You can bind to the **On Generate PCM Data** delegate to get PCM data as the sou
 
 ***
 
-You can convert seconds (e.g. playback time) to **hh:mm:ss** or **mm:ss** format string depending on the length using this function
+You can convert seconds (e.g. playback time) to **hh:mm:ss** or **mm:ss** format string depending on the length using this function.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/convertsecondstostring.jpg" alt="Convert Seconds To String node">
