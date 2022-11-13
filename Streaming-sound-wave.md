@@ -1,7 +1,5 @@
 A streaming sound wave is a wave that supports the dynamic adding of audio data, including during playback.
 
-The idea is quite simple, create a streaming sound wave and populate the audio data dynamically.
-
 First you need to create a streaming sound wave.
 
 <p align="center">
