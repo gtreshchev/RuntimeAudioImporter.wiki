@@ -1,7 +1,7 @@
 To play back an imported sound wave, use the same functions as for a regular one. For example using the PlaySound2D or Play function from an audio component such as Sound Cue.
 
 <p align="center">
-<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/playsoundwave.jpg" alt="Different examples for playing a sound wave">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/playsoundwave.jpg" alt="Various examples of playing a sound wave">
 </p>
 
 ***
