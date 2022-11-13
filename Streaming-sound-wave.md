@@ -24,7 +24,7 @@ After that, you can call the appropriate functions to dynamically append audio d
 
 ***
 
-For memory optimization purposes, you can also release already played audio data, which is relevant if your playback should not be rewound. Don't call this function too often as it will reallocate memory for all audio data.
+For memory optimization purposes, you can also release already played audio data, which is relevant if your playback should not be rewound back. Don't call this function too often as it will reallocate memory for all audio data.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/releaseplayedaudiodata.jpg" alt="Release Played Audio Data node">
