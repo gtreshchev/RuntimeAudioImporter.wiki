@@ -21,11 +21,3 @@ After that, you can call the appropriate functions to dynamically append audio d
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/appendaudiodata.jpg" alt="Various examples of appending audio data">
 </p>
-
-***
-
-For memory optimization purposes, you can also release already played audio data, which is relevant if your playback should not be rewound back. Don't call this function too often as it will reallocate memory for all audio data.
-
-<p align="center">
-<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/releaseplayedaudiodata.jpg" alt="Release Played Audio Data node">
-</p>
