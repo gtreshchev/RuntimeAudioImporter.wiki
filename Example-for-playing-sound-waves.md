@@ -43,3 +43,11 @@ You can manually clear the audio data using the **Release Memory** function. It 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/releasememory.jpg" alt="Release Memory node">
 </p>
+
+***
+
+For memory optimization purposes, you can also release already played audio data, which is relevant if your playback should not be rewound back. Don't call this function too often as it will reallocate memory for all audio data.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/releaseplayedaudiodata.jpg" alt="Release Played Audio Data node">
+</p>
