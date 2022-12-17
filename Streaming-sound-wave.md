@@ -16,6 +16,14 @@ You can then play back that sound wave. However, this is not necessary to do now
 
 ***
 
+You can optionally pre-allocate audio data (bytes) to avoid reallocating the entire PCM buffer each time the audio data is appended.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/preallocateaudiodata.jpg" alt="Pre Allocate Audio Data">
+</p>
+
+***
+
 After that, you can call the appropriate functions to dynamically append audio data to the end of the existing buffer. Playback will follow the sequence of these appends.
 
 <p align="center">
