@@ -12,6 +12,8 @@ To rewind the playback time of the sound wave, use the **Rewind Playback Time** 
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/rewindplaybacktime.jpg" alt="An example of rewinding playback of a sound wave for 32 seconds">
 </p>
 
+Note: when audio data has been trimmed from the beginning (eg. using the ReleasePlayedAudioData function), the playback time is determined by the DurationOffset property.
+
 ***
 
 To get the current playing time of the sound wave, use the **Get Playback Time** or **Get Playback Percentage** functions.
