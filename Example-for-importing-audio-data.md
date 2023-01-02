@@ -17,7 +17,7 @@ First, you need to create a Runtime Audio Importer object.
 
 ***
 
-If you want to track the progress of importing audio data (for example, to implement a loading screen), then you need to bind to the **On Progress** delegate.
+If you want to track the progress of importing audio data (for example, to implement a loading screen), then you need to bind to the **On Progress** delegate. You can do so by pulling the event pin from the bind event node.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/bindeventtoonprogress.jpg" alt="An example of binding to the On Progress delegate">
