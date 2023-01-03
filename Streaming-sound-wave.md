@@ -1,6 +1,6 @@
 A streaming sound wave is a wave that supports the dynamic adding of audio data, including during playback.
 
-First you need to create a streaming sound wave.
+First you should create a streaming sound wave.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/createstreamingsoundwave.jpg" alt="Create Streaming Sound Wave node">
