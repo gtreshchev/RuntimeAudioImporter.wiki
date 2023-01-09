@@ -1,4 +1,4 @@
-A streaming sound wave is a wave that supports the dynamic adding of audio data, including during playback.
+A streaming sound wave is a wave that supports the dynamic adding of audio data, including during playback. It has the same functionalities as the imported sound wave, for example, it can be rewound, used in SoundCues, MetaSounds, etc.
 
 First you should create a streaming sound wave.
 
