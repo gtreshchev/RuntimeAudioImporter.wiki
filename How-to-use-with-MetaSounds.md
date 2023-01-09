@@ -34,6 +34,8 @@ Afterwards you can use all the same functionalities that are supposed to be on t
 
 The workflow for importing audio data is the same, but after your sound wave is ready, you must also call the appropriate function to prepare the sound wave for use by MetaSounds.
 
+Note: if you use [Streaming](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Streaming-sound-wave) (including [Capturable](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Capturable-sound-wave)) sound wave, you should prepare the sound wave each time you append audio data so that you always have the latest audio data loaded into MetaSounds. Don't call this too often, as it's quite a resource-intensive operation.
+
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/preparesoundwaveformetasound.jpg" alt="Prepare Sound Wave For MetaSounds">
 </p>
