@@ -23,3 +23,11 @@ After that, you can start capturing, during which the audio data will be populat
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/startandstopcapture.jpg" alt="Start and Stop capture nodes">
 </p>
+
+***
+
+In the end, your implementation might look like this.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/capturablesoundwave.jpg" alt="An example of using a capturable sound wave">
+</p>
