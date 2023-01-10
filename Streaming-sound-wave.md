@@ -29,3 +29,11 @@ After that, you can call the appropriate functions to dynamically append audio d
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/appendaudiodata.jpg" alt="Various examples of appending audio data">
 </p>
+
+***
+
+In the end, your implementation might look like this.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/streamingsoundwave.jpg" alt="An example of using a streaming sound wave">
+</p>
