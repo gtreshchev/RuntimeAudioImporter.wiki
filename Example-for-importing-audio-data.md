@@ -1,8 +1,8 @@
 This process can be represented by several steps:
 1. Create Runtime Audio Importer.
-2. Bind to all required delegates (**On Progress** and **On Result**).
+2. Bind to all required delegates (**OnProgress** and **OnResult**).
 3. Import audio from file or buffer.
-4. Play the imported sound wave received through the **On Result** delegate (more info [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-playing-sound-waves))
+4. Play the imported sound wave received through the **OnResult** delegate (more info [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-playing-sound-waves))
 
 <details>
 <summary>Blueprints example</summary>
