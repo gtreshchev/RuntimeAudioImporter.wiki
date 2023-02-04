@@ -1,8 +1,7 @@
-There is a capturable sound wave inherits from the [streaming sound wave](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Streaming-sound-wave).
+There is a capturable sound wave derived from the [streaming sound wave](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Streaming-sound-wave).
 It supports capturing audio data from input devices (such as a microphone) so that it can be played back later.
 
-You can use this to capture audio data first and then play sound, or to capture and play sound at the same time simultaneously, without restrictions.
-It has the same functionalities as the imported sound wave, for example, it can be rewound, used in SoundCues, MetaSounds, etc.
+It provides the same capabilities as an imported sound wave, including rewinding, usage in SoundCues, MetaSounds, and more. With this feature, you can choose to capture audio data first and play it later, or capture and play audio simultaneously, without limitations.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/createcapturablesoundwave.jpg" alt="Create Capturable Sound Wave node">
