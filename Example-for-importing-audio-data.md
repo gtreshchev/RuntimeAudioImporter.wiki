@@ -51,7 +51,7 @@ This is a basic code example for importing audio from a file.
 
 The example uses the **ImportAudioExample** function located in the **UImportAudioClassExample** class within the **EXAMPLEMODULE** module.
 
-Note: To successfully run the example, make sure to add the **RuntimeAudioImporter** module to either **PublicDependencyModuleNames** or **PrivateDependencyModuleNames** in the .Build.cs file, as well as to your project's **.uproject** file."
+Note: To successfully run the example, make sure to add the **RuntimeAudioImporter** module to either **PublicDependencyModuleNames** or **PrivateDependencyModuleNames** in the .Build.cs file, as well as to your project's **.uproject** file.
 
 **Header file (.h):**
 ```c++
