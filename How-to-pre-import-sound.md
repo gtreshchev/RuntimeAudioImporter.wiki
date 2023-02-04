@@ -1,8 +1,8 @@
-You can import an audio file with any supported format directly to the editor which will be presented as an asset of the Imported Sound Wave. The approach is very similar of how it is done on a regular sound wave, but in this case it will work in the context of the sound wave of this plugin.
+Importing an audio file into the editor is straightforward and is similar to the process for a regular sound wave. The only difference is that the audio file will be presented as an asset of the Imported Sound Wave in the context of this plugin.
 
-To begin, select the audio file to import and rename it so that the extension ends with **".imp"**. For example, if your file is **AudioFile.mp3**, then it should be **AudioFile.imp**.
+To import an audio file, first select it and rename it to have the extension **.imp**. For example, if the file is named **AudioFile.mp3**, it should be renamed to **AudioFile.imp**. The audio file must be in a supported format.
 
-Then you just need to drag and drop the file into the editor and it will be presented as an asset.
+Then simply drag and drop it into the editor, and it will be presented as an asset of the Imported Sound Wave.
 
 ![Pre-Imported Sound Asset](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/preimportedasset.jpg)
 
