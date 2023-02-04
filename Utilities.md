@@ -1,4 +1,4 @@
-After you have imported a sound wave, you can export it to memory or a file. The supported formats for exporting are the following: OGG VORBIS, WAV, and RAW (PCM).
+Once you have imported a sound wave, you can export it to memory or a file in one of the supported formats: OGG VORBIS, WAV, RAW (PCM).
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/exportsoundwave.jpg" alt="Export Sound Wave nodes">
@@ -6,7 +6,7 @@ After you have imported a sound wave, you can export it to memory or a file. The
 
 ***
 
-You can transcode one RAW format to another using the corresponding functions.
+You can transcode one RAW format into another using the corresponding functions.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/transcoderaw.jpg" alt="Transcode RAW Data nodes">
@@ -14,7 +14,15 @@ You can transcode one RAW format to another using the corresponding functions.
 
 ***
 
-You can manually try to get the audio data format. The first method involves recognition by file extension. The second involves recognition from audio data, which is more accurate, but expensive, as it involves loading audio data into memory. This does not need to be called manually as it is called automatically when importing.
+To obtain basic audio header information (metadata) from audio data, consider using the following functions as they are more cost-effective than the full process of importing the audio into a sound wave.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/getaudioheaderinfo.jpg" alt="Get Audio Header Info nodes">
+</p>
+
+***
+
+To manually determine the audio data format, you have two options. The first is based on file extension recognition, while the second method involves analyzing the audio data, which is more accurate but requires loading the audio data into memory. Note that the process is automatically performed during the import stage, so manual intervention is not necessary.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/getaudioformat.jpg" alt="Get Audio Format nodes">
