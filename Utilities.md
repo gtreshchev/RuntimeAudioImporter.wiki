@@ -1,4 +1,4 @@
-Once you have imported a sound wave, you can export it to memory or a file in one of the supported formats: OGG VORBIS, WAV, RAW (PCM).
+Once you have imported a sound wave, you can export it to memory or a file in one of the supported formats: OGG VORBIS, WAV, BINK, RAW (PCM).
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/exportsoundwave.jpg" alt="Export Sound Wave nodes">
