@@ -32,7 +32,7 @@ To manually determine the audio data format, you have two options. The first is 
 
 ***
 
-You can bind to the **On Generate PCM Data** delegate to get PCM data as the sound wave plays. This can be useful when analyzing audio data.
+You can use the **OnGeneratePCMData** delegate to obtain PCM data as the sound wave plays. This is useful when processing or analyzing the PCM audio data.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/ongeneratepcmdata.jpg" alt="On Generate PCM Data delegate">
@@ -40,7 +40,15 @@ You can bind to the **On Generate PCM Data** delegate to get PCM data as the sou
 
 ***
 
-You can convert seconds (e.g. playback time) to **hh:mm:ss** or **mm:ss** format string depending on the length using this function.
+You can scan a directory, with the option to search recursively, for audio files. The resulting string array will contain the paths of the audio files, which can be imported.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/scandirectoryforaudiofiles.jpg" alt="Scan Directory For Audio Files">
+</p>
+
+***
+
+This function can convert seconds (e.g., playback time) into either the **hh:mm:ss** or **mm:ss** format string, depending on the length.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/convertsecondstostring.jpg" alt="Convert Seconds To String node">
