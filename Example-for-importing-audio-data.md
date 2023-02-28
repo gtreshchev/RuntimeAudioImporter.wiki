@@ -2,7 +2,7 @@ The process of importing audio can be broken down into several steps:
 1. Create a Runtime Audio Importer.
 2. Bind to the required delegates (**OnProgress** and **OnResult**).
 3. Import audio from a file or buffer.
-4. Play the imported sound wave received through the **OnResult** delegate (more info is [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-playing-sound-waves))
+4. Play the imported sound wave received through the **OnResult** delegate (more info is [here](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/Example-for-playing-sound-waves)).
 
 <details>
 <summary>Blueprints example</summary>
