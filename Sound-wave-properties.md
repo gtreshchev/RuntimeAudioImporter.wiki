@@ -1,3 +1,11 @@
+You can directly retrieve the entire PCM buffer from a sound wave.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/getpcmbuffer.jpg" alt="Get PCM Buffer node">
+</p>
+
+***
+
 You can set looping to automatically rewind the sound wave playback time to zero and play after playback ends.
 
 <p align="center">
