@@ -1,6 +1,5 @@
-**WARNING: This documentation will only be relevant for UE >= 5.3 with [this](https://github.com/EpicGames/UnrealEngine/pull/9885) and [this](https://github.com/EpicGames/UnrealEngine/pull/9901) PRs that are not merged yet.
-And due to scaling issues that are not resolved in MetaSounds yet, only imported sound wave is supported, without its derived waves (e.g. streaming and capturable sound waves are not supported).
-**
+**WARNING: This documentation will only be relevant for UE >= 5.3 with [this](https://github.com/EpicGames/UnrealEngine/pull/9885) and [this](https://github.com/EpicGames/UnrealEngine/pull/9901) PRs that are not merged yet.**
+**And due to scaling issues that are not resolved in MetaSounds yet, only imported sound wave is supported, without its derived waves (e.g. streaming and capturable sound waves are not supported).**
 
 Imported sound wave can be used in MetaSounds to play with Wave Player, just like a regular sound wave. Though there are some extra steps to make this support.
 
