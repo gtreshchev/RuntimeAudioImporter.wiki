@@ -2,6 +2,8 @@
 
 Runtime Audio Importer is an open-source plugin to import audio data with different formats into the game at runtime.
 
+It also includes features for transcoding to different formats and exporting audio data.
+
 ## How to install
 There're two ways to install the plugin:
 1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-audio-importer).
