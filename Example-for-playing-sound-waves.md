@@ -14,7 +14,7 @@ To rewind the playback time of the sound wave, use the **Rewind Playback Time** 
 
 Note: when audio data has been trimmed from the beginning (eg. using the ReleasePlayedAudioData function), the playback time is determined by the DurationOffset property.
 
-Additionally, in UE versions up to 4.27, if you want to start playback from a specific time greater than 0, you must use this function beforehand. Otherwise, the sound may not play back properly due to internal engine issues handling the procedural waves. 
+Additionally, in UE versions up to 4.27, if you want to start playback from a specific time greater than 0, you must use this function instead, beforehand. Otherwise, the sound may not play back properly due to internal engine issues handling the procedural waves. 
 
 ***
 
