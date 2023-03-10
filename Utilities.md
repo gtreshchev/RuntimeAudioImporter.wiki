@@ -40,6 +40,14 @@ You can use the **OnGeneratePCMData** delegate to obtain PCM data as the sound w
 
 ***
 
+The **OnPopulateAudioData** delegate can be used to obtain newly populated PCM data, which is particularly useful for streaming sound waves and can simplify the audio analysis process.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/onpopulateaudiodata.jpg" alt="On Populate Audio Data delegate">
+</p>
+
+***
+
 You can scan a directory, with the option to search recursively, for audio files. The resulting string array will contain the paths of the audio files, which can be imported.
 
 <p align="center">
