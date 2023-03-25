@@ -35,3 +35,11 @@ You can set subtitles, namely, define the text and the time at which they should
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/setsubtitles.jpg" alt="Set Looping node">
 </p>
+
+***
+
+To change the sample rate (i.e., resample) or number of channels (i.e., mix) in the imported sound wave, you can call the appropriate functions. This will modify the entire sound wave data and affect the output from the `OnGeneratePCMData` and `OnPopulateAudioData` delegates accordingly.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/resampleandmix.jpg" alt="Resample Sound Wave and Mix Sound Wave Channels nodes">
+</p>
