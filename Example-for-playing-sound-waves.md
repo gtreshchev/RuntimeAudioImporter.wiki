@@ -57,3 +57,11 @@ For memory optimization purposes, you can also release already played audio data
 </p>
 
 Note: when calling this function, to rewind playback time to the beginning and not get confused with timing, use the **DurationOffset** property (which defines the amount of audio data released to properly handle continuous playback).
+
+***
+
+To change the sample rate (i.e., resample) or number of channels (i.e., mix) in the imported sound wave, you can call the appropriate functions. This will modify the entire sound wave data and affect the output from the `OnGeneratePCMData` and `OnPopulateAudioData` delegates accordingly.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/resampleandmix.jpg" alt="Resample Sound Wave and Mix Sound Wave Channels nodes">
+</p>
