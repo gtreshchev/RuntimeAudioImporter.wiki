@@ -25,6 +25,14 @@ After that, you can start capturing, during which the audio data will be populat
 
 ***
 
+You can optionally mute or unmute sound capture to prevent the accumulation of audio data without interrupting the capturing process. Sometimes it is useful when switching capturing frequently, because when you start recording through StartCapture, there are minor hitches on the engine's side.
+
+<p align="center">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/togglemute.jpg" alt="Toggle Mute nodes">
+</p>
+
+***
+
 In the end, your implementation might look like this.
 
 <p align="center">
