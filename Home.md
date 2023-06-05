@@ -9,7 +9,7 @@ There're two ways to install the plugin:
 1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-audio-importer).
 2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeAudioImporter/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeAudioImporter"**.
 
-## Basic internal description
+## Basic description
 Any imported audio data is transcoded to 32-bit IEEE floating point PCM format, which is used to instantly transfer data to the audio render during playback. The plugin uses custom sound wave inherited from USoundWaveProcedural.
 
 ## Example for importing and playing a sound wave
