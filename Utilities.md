@@ -30,7 +30,7 @@ The **OnPopulateAudioData** delegate can be used to obtain newly populated PCM d
 
 ***
 
-The **OnPopulateAudioState** delegate functions similarly to **OnPopulateAudioData** but doesn't broadcast the populated audio data. This might be useful, for example, when dealing with streaming sound waves and needing to maintain sequential order by appending the audio data only once this delegate is triggered each time.
+The **OnPopulateAudioState** delegate functions similarly to **OnPopulateAudioData** but doesn't broadcast the populated audio data. This can be useful when you want to track when the audio data is populated without passing an array of the populated audio data, which can improve performance.
 
 <p align="center">
 <img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/onpopulateaudiostate.jpg" alt="On Populate Audio State delegate">
