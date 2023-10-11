@@ -1,8 +1,8 @@
 ![Runtime Audio Importer Documentation](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/banner.jpg)
 
-Runtime Audio Importer is an open-source plugin to import audio data with different formats into the game at runtime.
+Runtime Audio Importer is an open-source plugin designed for importing audio data in various formats into the game at runtime. It supports the following formats: **MP3**, **WAV**, **FLAC**, **OGG VORBIS**, **BINK**, and **RAW (PCM)**.
 
-It also includes features for transcoding to different formats and exporting audio data.
+Additionally, this plugin includes features for transcoding and exporting audio data in the following formats: **OGG VORBIS**, **WAV**, **BINK**, and **RAW (PCM)**.
 
 ## How to install
 There're two ways to install the plugin:
