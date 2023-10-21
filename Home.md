@@ -15,5 +15,7 @@ Any imported audio data is transcoded to 32-bit IEEE floating point PCM format, 
 ## Example for importing and playing a sound wave at runtime
 ![](https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/fullexample.jpg)
 
+P.S. If you want to import audio into the Editor (aka pre-import), please follow this [link](https://github.com/gtreshchev/RuntimeAudioImporter/wiki/2.-Pre-Importing-Audio-Data).
+
 ## Live example
 [There is an example of a simple Android game that demonstrates the plugin's ability.](https://play.google.com/store/apps/details?id=hop.dash)
