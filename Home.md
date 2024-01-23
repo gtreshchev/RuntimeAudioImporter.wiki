@@ -6,7 +6,7 @@ Additionally, this plugin includes features for transcoding and exporting audio 
 
 ## How to install
 There are two ways to install the plugin:
-1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-audio-importer).
+1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/runtime-audio-importer) ([MetaSound-specific version](https://www.unrealengine.com/marketplace/product/runtime-audio-importer-metasound)).
 2. Manual installation. Select and download [the release](https://github.com/gtreshchev/RuntimeAudioImporter/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / RuntimeAudioImporter"**. Afterward, regenerate the project files and rebuild the project.
 
 ## Basic description
