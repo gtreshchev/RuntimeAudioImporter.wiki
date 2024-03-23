@@ -9,7 +9,7 @@ To obtain basic audio header information (metadata) from audio data, consider us
 To manually determine the audio data format, you have two options. The first is based on file extension recognition, while the second method involves analyzing the audio data, which is more accurate but requires loading the audio data into memory. Note that the process is automatically performed during the import stage, so manual intervention is not necessary.
 
 <p align="center">
-<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/getaudioformat.jpg" alt="Get Audio Format nodes">
+<img src="https://github.com/gtreshchev/RuntimeAudioImporter/raw/main/Resources/Documentation/getaudioformats.jpg" alt="Get Audio Format nodes">
 </p>
 
 ***
