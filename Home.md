@@ -4,6 +4,8 @@ Runtime Audio Importer is an open-source plugin for Unreal Engine designed for i
 
 Additionally, this plugin includes features for transcoding and exporting audio data in the following formats: **OGG VORBIS**, **WAV**, **BINK**, and **RAW (PCM)**.
 
+## How to install
+
 [Marketplace](https://www.unrealengine.com/marketplace/product/runtime-audio-importer) ([MetaSound-specific version](https://www.unrealengine.com/marketplace/product/runtime-audio-importer-metasound)).
 
 ## Basic description
